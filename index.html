@@ -1,0 +1,698 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Serenity Pines AFH LLC | Compassionate Adult Family Home</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="description" content="Serenity Pines AFH LLC in Renton, WA - Quality care begins with understanding." />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-size: 17px;
+            line-height: 1.75;
+            color: #444;
+            background: #fff;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 600;
+            line-height: 1.5;
+            margin: 0 0 1rem 0;
+            letter-spacing: -0.025em;
+        }
+
+        h1 { font-size: 2.75rem; }
+        h2 { font-size: 2.25rem; color: #2c5f4f; }
+        h3 { font-size: 1.5rem; color: #2c5f4f; }
+
+        p { margin: 0 0 1.5rem 0; }
+
+        strong { color: #2c5f4f; font-weight: 600; }
+
+        a {
+            color: #4a7c6b;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover { color: #2c5f4f; }
+
+        #wrapper {
+            display: flex;
+            flex-direction: column;
+        }
+
+        section {
+            display: flex;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        section.intro {
+            background: linear-gradient(135deg, rgba(44, 95, 79, 0.9), rgba(74, 124, 107, 0.9));
+            color: white;
+        }
+
+        section:not(.intro):nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        section > header,
+        section > .content {
+            padding: 5rem 4rem;
+        }
+
+        section > header {
+            flex: 0 0 35%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.02);
+            border-right: solid 1px rgba(255, 255, 255, 0.08);
+        }
+
+        section:not(.intro) > header {
+            background: transparent;
+            border-right: solid 1px rgba(0, 0, 0, 0.05);
+        }
+
+        section > .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .intro header {
+            text-align: center;
+            padding: 8rem 4rem;
+        }
+
+        .intro h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+
+        .intro p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .intro .content {
+            padding: 0;
+            background: rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .intro .content img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        ul.actions {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+            padding: 0;
+            justify-content: center;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 0.9rem 2.5rem;
+            background: white;
+            color: #2c5f4f;
+            border: 2px solid white;
+            border-radius: 3px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .button:hover {
+            background: transparent;
+            color: white;
+        }
+
+        .button.primary {
+            background: #4a7c6b;
+            border-color: #4a7c6b;
+            color: white;
+        }
+
+        .button.primary:hover {
+            background: #2c5f4f;
+            border-color: #2c5f4f;
+        }
+
+        .button.large {
+            padding: 1.1rem 3rem;
+            font-size: 1rem;
+        }
+
+        .scrolly {
+            display: block;
+            width: 3rem;
+            height: 3rem;
+            margin: 2rem auto 0;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            position: relative;
+            cursor: pointer;
+            transition: border-color 0.2s ease;
+        }
+
+        .scrolly:hover {
+            border-color: white;
+        }
+
+        .scrolly:after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0.5rem;
+            height: 0.5rem;
+            border-right: 2px solid white;
+            border-bottom: 2px solid white;
+            transform: translate(-50%, -70%) rotate(45deg);
+        }
+
+        ul.feature-icons {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            padding: 0;
+        }
+
+        ul.feature-icons li {
+            padding-left: 3.5rem;
+            position: relative;
+        }
+
+        ul.feature-icons li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2.5rem;
+            height: 2.5rem;
+            background: #4a7c6b;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        ul.alt {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul.alt li {
+            padding: 1rem 0;
+            border-top: solid 1px rgba(0, 0, 0, 0.1);
+        }
+
+        ul.alt li:first-child {
+            border-top: 0;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .gallery a {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            border-radius: 4px;
+            background: #ddd;
+            aspect-ratio: 4/3;
+        }
+
+        .gallery a.portrait {
+            aspect-ratio: 3/4;
+        }
+
+        .gallery a.landscape {
+            aspect-ratio: 16/9;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery a:hover img {
+            transform: scale(1.05);
+        }
+
+        ul.items {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            padding: 0;
+            margin: 3rem 0;
+        }
+
+        ul.items li h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #2c5f4f;
+        }
+
+        ul.items li span,
+        ul.items li a {
+            display: block;
+            color: #666;
+        }
+
+        form .fields {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        form .field {
+            grid-column: span 2;
+        }
+
+        form .field.half {
+            grid-column: span 1;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            border: solid 1px rgba(0, 0, 0, 0.15);
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.2s ease;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #4a7c6b;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        blockquote {
+            border-left: 4px solid #4a7c6b;
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            background: rgba(74, 124, 107, 0.05);
+            font-style: italic;
+        }
+
+        blockquote strong {
+            font-style: normal;
+            display: block;
+            margin-top: 1rem;
+        }
+
+        .copyright {
+            padding: 2rem 4rem;
+            text-align: center;
+            color: #999;
+            font-size: 0.9rem;
+            border-top: solid 1px rgba(0, 0, 0, 0.1);
+        }
+
+        .image.main {
+            display: block;
+            width: 100%;
+            margin: 2rem 0;
+            border-radius: 4px;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media screen and (max-width: 980px) {
+            section {
+                flex-direction: column;
+                min-height: auto;
+            }
+
+            section > header {
+                border-right: 0;
+                border-bottom: solid 1px rgba(0, 0, 0, 0.05);
+            }
+
+            section > header,
+            section > .content {
+                padding: 3rem 2rem;
+                flex: none;
+            }
+
+            .intro h1 {
+                font-size: 2.5rem;
+            }
+
+            form .field.half {
+                grid-column: span 2;
+            }
+        }
+
+        @media screen and (max-width: 736px) {
+            body { font-size: 16px; }
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.75rem; }
+            h3 { font-size: 1.25rem; }
+            section > header,
+            section > .content {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="wrapper">
+
+        <!-- Intro -->
+        <section class="intro">
+            <header>
+                <h1>Serenity Pines AFH LLC</h1>
+                <p>Compassionate Care in Renton, WA | Person-Centered Approach</p>
+                <ul class="actions">
+                    <li><a href="#first" class="arrow scrolly"><span class="label">Next</span></a></li>
+                </ul>
+            </header>
+            <div class="content">
+                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM.jpeg" alt="Serenity Pines Exterior" />
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="first">
+            <header>
+                <h2>About Us</h2>
+            </header>
+            <div class="content">
+                <p><strong>At Serenity Pines, quality care begins with understanding</strong> each individual's needs, preferences, and dignity. We provide exceptional care in a warm, home-like environment where residents feel safe, comfortable, and valued.</p>
+                <p>Our Adult Family Home is dedicated to supporting the unique needs of each individual with compassion and respect. We believe in creating individualized care plans that honor the dignity and independence of every person we serve, while maintaining open communication with families and healthcare teams.</p>
+                <span class="image main"><img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (2).jpeg" alt="Living Room" /></span>
+            </div>
+        </section>
+
+        <!-- Principles -->
+        <section>
+            <header>
+                <h2>Our Guiding Principles</h2>
+            </header>
+            <div class="content">
+                <p><strong>We are guided by core values</strong> that shape every aspect of care at Serenity Pines.</p>
+                <ul class="feature-icons">
+                    <li>Person-centered care tailored to each individual</li>
+                    <li>Safety and comfort in a home-like setting</li>
+                    <li>Respect for cultural, personal, and medical needs</li>
+                    <li>Clear communication with families and care teams</li>
+                    <li>Dignity and independence for all residents</li>
+                    <li>Compassionate, professional caregiving staff</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section>
+            <header>
+                <h2>Comprehensive Care Services</h2>
+            </header>
+            <div class="content">
+                <p><strong>We provide a full range of services</strong> to meet the diverse needs of our residents.</p>
+
+                <section>
+                    <header>
+                        <h3>Daily Living Assistance</h3>
+                    </header>
+                    <div class="content">
+                        <ul class="alt">
+                            <li><strong>Personal Care:</strong> Bathing, grooming, dressing, and hygiene assistance</li>
+                            <li><strong>Nutrition:</strong> Balanced meals accommodating dietary needs</li>
+                            <li><strong>Medication Management:</strong> Proper administration and monitoring</li>
+                            <li><strong>Mobility Support:</strong> Assistance with walking and transfers</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section>
+                    <header>
+                        <h3>Health & Wellness</h3>
+                    </header>
+                    <div class="content">
+                        <ul class="alt">
+                            <li><strong>Healthcare Coordination:</strong> Working with physicians and specialists</li>
+                            <li><strong>Health Monitoring:</strong> Regular assessments and vital sign checks</li>
+                            <li><strong>Specialized Care:</strong> Memory care, chronic condition management</li>
+                            <li><strong>Physical Activities:</strong> Gentle exercise and movement programs</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Tour Our Facility -->
+        <section>
+            <header>
+                <h2>Tour Our Facility</h2>
+            </header>
+            <div class="content">
+                <p><strong>Take a virtual tour</strong> of Serenity Pines and see our comfortable, accessible home environment.</p>
+                
+                <section>
+                    <header>
+                        <h3>Exterior & Entrance</h3>
+                    </header>
+                    <div class="content">
+                        <div class="gallery">
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM.jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM.jpeg" alt="Exterior" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (3).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (3).jpeg" alt="Accessible Entrance" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <header>
+                        <h3>Living Areas</h3>
+                    </header>
+                    <div class="content">
+                        <div class="gallery">
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (3).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (3).jpeg" alt="Living Room" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (2).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (2).jpeg" alt="Living Space" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (2).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (2).jpeg" alt="Common Area" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM (3).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM (3).jpeg" alt="Dining" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <header>
+                        <h3>Bedrooms</h3>
+                    </header>
+                    <div class="content">
+                        <div class="gallery">
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (1).jpeg">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.46 PM (1).jpeg" alt="Bedroom" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM.jpeg">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM.jpeg" alt="Bedroom" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (1).jpeg">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (1).jpeg" alt="Bedroom" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <header>
+                        <h3>Bathrooms</h3>
+                    </header>
+                    <div class="content">
+                        <div class="gallery">
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM (1).jpeg">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM (1).jpeg" alt="Bathroom" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM.jpeg">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM.jpeg" alt="Bathroom" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <header>
+                        <h3>Kitchen</h3>
+                    </header>
+                    <div class="content">
+                        <div class="gallery">
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (5).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (5).jpeg" alt="Kitchen" />
+                            </a>
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (4).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.44 PM (4).jpeg" alt="Kitchen" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <header>
+                        <h3>Outdoor Deck</h3>
+                    </header>
+                    <div class="content">
+                        <div class="gallery">
+                            <a href="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM (2).jpeg" class="landscape">
+                                <img src="images/gallery/fulls/WhatsApp Image 2025-12-12 at 7.33.45 PM (2).jpeg" alt="Deck" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section>
+            <header>
+                <h2>Visit Us Today</h2>
+            </header>
+            <div class="content">
+                <p><strong>Experience Serenity Pines for yourself.</strong> We welcome you to tour our home, meet our staff, and see why families trust us with their loved ones' care.</p>
+                <ul class="actions">
+                    <li><a href="#contact" class="button primary large scrolly">Schedule a Tour</a></li>
+                    <li><a href="tel:+15103853017" class="button large">Call Us Today</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <header>
+                <h2>Contact Us</h2>
+            </header>
+            <div class="content">
+                <p><strong>Have questions or ready to learn more?</strong> Reach out to us anytime.</p>
+                <form>
+                    <div class="fields">
+                        <div class="field half">
+                            <input type="text" name="name" placeholder="Your Name" required />
+                        </div>
+                        <div class="field half">
+                            <input type="email" name="email" placeholder="Your Email" required />
+                        </div>
+                        <div class="field half">
+                            <input type="tel" name="phone" placeholder="Phone Number" />
+                        </div>
+                        <div class="field half">
+                            <input type="text" name="subject" placeholder="Subject" />
+                        </div>
+                        <div class="field">
+                            <textarea name="message" placeholder="Your message..." rows="7" required></textarea>
+                        </div>
+                    </div>
+                    <ul class="actions">
+                        <li><button type="button" class="button primary" onclick="alert('Thank you! We will contact you soon.')">Send Message</button></li>
+                    </ul>
+                </form>
+            </div>
+            <footer>
+                <ul class="items">
+                    <li>
+                        <h3>Location</h3>
+                        <span>426 Stevens Ave NW<br />Renton, WA 98057</span>
+                    </li>
+                    <li>
+                        <h3>Phone</h3>
+                        <a href="tel:+15103853017">(510) 385-3017</a>
+                    </li>
+                    <li>
+                        <h3>Email</h3>
+                        <a href="mailto:serenitypinesafh@gmail.com">serenitypinesafh@gmail.com</a>
+                    </li>
+                    <li>
+                        <h3>Hours</h3>
+                        <span>Tours by appointment<br />Call anytime</span>
+                    </li>
+                </ul>
+            </footer>
+        </section>
+
+        <!-- Copyright -->
+        <div class="copyright">&copy; 2024 Serenity Pines AFH LLC. All rights reserved.</div>
+
+    </div>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
