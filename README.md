@@ -2,17 +2,17 @@
 
 Official website for **Serenity Pines Adult Family Home** located in Renton, Washington.
 
-## 🏡 About
+##  About
 
 Serenity Pines AFH LLC is a licensed adult family home providing compassionate, person-centered care in a safe and comfortable home-like environment. We believe quality care begins with understanding each individual's needs, preferences, and dignity.
 
 **Location:** 426 Stevens Ave NW, Renton, WA 98057
 
-## 🌐 Live Website
+## Live Website
 
 Visit our website: [https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/](https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/)
 
-## ✨ Features
+##  Features
 
 - **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
 - **Virtual Tour** - Photo galleries showcasing our beautiful facility
@@ -20,7 +20,7 @@ Visit our website: [https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/](https
 - **Contact Form** - Easy way for families to get in touch
 - **Accessibility** - Designed with accessibility in mind
 
-## 🎯 Our Core Principles
+## Our Core Principles
 
 1. **Person-centered care** tailored to each individual
 2. **Safety and comfort** in a home-like setting
@@ -35,7 +35,7 @@ Visit our website: [https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/](https
 - No external dependencies
 - Fast loading and optimized for performance
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Serenity-Pines-AFH-LLC/
@@ -47,20 +47,20 @@ Serenity-Pines-AFH-LLC/
 └── README.md                          # This file
 ```
 
-## 📞 Contact Information
+##  Contact Information
 
 - **Phone:** (510) 385-3017
 - **Email:** serenitypinesafh@gmail.com
 - **Address:** 426 Stevens Ave NW, Renton, WA 98057
 - **Hours:** Tours by appointment - Call anytime
 
-## 🔒 Copyright
+##  Copyright
 
 © 2024 Serenity Pines AFH LLC. All rights reserved.
 
 This website and its content are proprietary and not licensed for reuse. All photos and content are the property of Serenity Pines AFH LLC.
 
-## 📝 License
+##  License
 
 This is a private business website. The code and content are not open source and may not be reproduced or reused without explicit permission from Serenity Pines AFH LLC.
 
