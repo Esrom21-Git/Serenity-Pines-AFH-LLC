@@ -27,7 +27,7 @@ Visit our website: [https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/](https
 3. **Respect** for cultural, personal, and medical needs
 4. **Clear communication** with families and care teams
 
-## 🛠️ Technology
+## Technology
 
 - HTML5
 - CSS3
