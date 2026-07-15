@@ -754,13 +754,14 @@
             </header>
             <div class="content">
                 <p><strong>Have questions or ready to learn more?</strong> Reach out to us anytime.</p>
-                <form>
+                <form action="https://formspree.io/f/REPLACE_WITH_YOUR_ID" method="POST">
+                    <input type="hidden" name="_subject" value="New Serenity Pines inquiry" />
                     <div class="fields">
                         <div class="field half">
                             <input type="text" name="name" placeholder="Your Name" required />
                         </div>
                         <div class="field half">
-                            <input type="email" name="email" placeholder="Your Email" required />
+                            <input type="email" name="_replyto" placeholder="Your Email" required />
                         </div>
                         <div class="field half">
                             <input type="tel" name="phone" placeholder="Phone Number" />
@@ -773,7 +774,7 @@
                         </div>
                     </div>
                     <ul class="actions">
-                        <li><button type="button" class="button primary" onclick="alert('Thank you! We will contact you soon.')">Send Message</button></li>
+                        <li><button type="submit" class="button primary">Send Message</button></li>
                     </ul>
                 </form>
             </div>
