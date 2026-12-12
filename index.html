@@ -1,846 +1,887 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Serenity Pines AFH LLC | Compassionate Adult Family Home</title>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <meta name="description" content="Serenity Pines AFH LLC in Renton, WA - Quality care begins with understanding." />
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Serenity Pines AFH LLC | Adult Family Home in Renton, WA</title>
+    <meta name="description" content="Serenity Pines is a licensed 4-resident adult family home in Renton, WA offering person-centered care, hospice and end-of-life care, Hoyer lift transfers and diabetic care. Staff speak English, Tigrinya and Amharic. Now accepting residents." />
+    <link rel="canonical" href="https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/" />
+    <meta name="theme-color" content="#2c5f4f" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232c5f4f'/%3E%3Cpath d='M32 10 L48 34 H40 L52 50 H12 L24 34 H16 Z' fill='%23fff'/%3E%3Crect x='29' y='50' width='6' height='6' fill='%23fff'/%3E%3C/svg%3E" />
+
+    <!-- The hero image is a CSS background, so tell the browser to start it early. -->
+    <link rel="preload" as="image" href="images/gallery/fulls/exterior-front.jpg" fetchpriority="high" />
+
+    <!-- Open Graph: how the site looks when shared by text, Facebook, etc. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Serenity Pines AFH LLC" />
+    <meta property="og:title" content="Serenity Pines AFH LLC | Adult Family Home in Renton, WA" />
+    <meta property="og:description" content="A licensed 4-resident adult family home in Renton, WA. Person-centered care in a warm, accessible home. Now accepting residents." />
+    <meta property="og:url" content="https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/" />
+    <meta property="og:image" content="https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/images/gallery/fulls/exterior-front.jpg" />
+    <meta property="og:image:alt" content="The front of Serenity Pines, a single-story home with a landscaped yard" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Structured data for Google (LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "MedicalBusiness"],
+      "name": "Serenity Pines AFH LLC",
+      "description": "Licensed adult family home in Renton, WA providing person-centered care for up to 4 residents.",
+      "url": "https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/",
+      "image": "https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/images/gallery/fulls/exterior-front.jpg",
+      "telephone": "+1-510-385-3017",
+      "email": "serenitypinesafh@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "426 Stevens Ave NW",
+        "addressLocality": "Renton",
+        "addressRegion": "WA",
+        "postalCode": "98057",
+        "addressCountry": "US"
+      },
+      "areaServed": "Renton, WA",
+      "knowsLanguage": ["English", "Tigrinya", "Amharic"],
+      "openingHours": "Mo-Su 00:00-23:59"
+    }
+    </script>
+
+    <!-- Structured data for the FAQ below -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an adult family home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An adult family home (AFH) is a residential home licensed by Washington State to provide room, board, and personal care for a small number of adults. Residents get the attention of a small household instead of a large facility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many residents live at Serenity Pines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We care for up to four residents, and we currently have three openings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kinds of care do you provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Help with daily living (bathing, dressing, meals, medications, mobility), plus hospice and end-of-life care, Hoyer lift and two-person transfers, and diabetic care."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What languages do your caregivers speak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English, Tigrinya, and Amharic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we visit before deciding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tours are by appointment. Call (510) 385-3017 or send a message through the website and we will set up a time."
+          }
         }
+      ]
+    }
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 80px; /* Account for sticky nav */
+            scroll-padding-top: 110px; /* sticky top bar + nav */
         }
 
         body {
-            font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             font-size: 17px;
             line-height: 1.75;
             color: #444;
             background: #fff;
         }
 
-        h1, h2, h3, h4, h5, h6 {
+        h1, h2, h3, h4 {
             font-weight: 600;
-            line-height: 1.5;
+            line-height: 1.35;
             margin: 0 0 1rem 0;
-            letter-spacing: -0.025em;
-        }
-
-        h1 { font-size: 2.75rem; }
-        h2 { font-size: 2.25rem; color: #2c5f4f; }
-        h3 { font-size: 1.5rem; color: #2c5f4f; }
-
-        p { margin: 0 0 1.5rem 0; }
-
-        strong { color: #2c5f4f; font-weight: 600; }
-
-        a {
-            color: #4a7c6b;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        a:hover { color: #2c5f4f; }
-
-        /* Navigation Bar */
-        .nav-bar {
-            background: linear-gradient(135deg, #2c5f4f, #4a7c6b);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 2rem;
-        }
-
-        .nav-logo {
-            color: white;
-            font-size: 1.3rem;
-            font-weight: 700;
             letter-spacing: -0.02em;
         }
+        h1 { font-size: 2.75rem; }
+        h2 { font-size: 2.1rem; color: #2c5f4f; }
+        h3 { font-size: 1.35rem; color: #2c5f4f; }
+        p { margin: 0 0 1.25rem 0; }
+        strong { color: #2c5f4f; font-weight: 600; }
 
-        .nav-menu {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
+        a { color: #3d6b5b; text-decoration: none; transition: color 0.2s ease; }
+        a:hover { color: #2c5f4f; text-decoration: underline; }
+        a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible,
+        summary:focus-visible {
+            outline: 3px solid #f0b429;
+            outline-offset: 2px;
         }
 
+        .skip-link {
+            position: absolute; left: -9999px; top: 0;
+            background: #fff; color: #2c5f4f; padding: 0.75rem 1rem; z-index: 2000;
+        }
+        .skip-link:focus { left: 1rem; top: 1rem; }
+
+        /* Sticky header: call bar + nav */
+        .site-header { position: sticky; top: 0; z-index: 1000; }
+
+        .top-bar {
+            background: #1f4a3d;
+            color: #fff;
+            font-size: 0.95rem;
+        }
+        .top-bar .inner {
+            max-width: 1200px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+            gap: 1rem; padding: 0.4rem 2rem; flex-wrap: wrap;
+        }
+        .top-bar a { color: #fff; font-weight: 600; }
+        .openings {
+            background: #f0b429; color: #1f2d27;
+            padding: 0.1rem 0.7rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem;
+        }
+
+        .nav-bar {
+            background: linear-gradient(135deg, #2c5f4f, #4a7c6b);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .nav-container {
+            max-width: 1200px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.9rem 2rem;
+        }
+        .nav-logo { color: #fff; font-size: 1.3rem; font-weight: 700; }
+        .nav-logo:hover { color: #fff; text-decoration: none; }
+        .nav-menu { display: flex; gap: 2rem; list-style: none; }
         .nav-menu a {
-            color: white;
-            font-weight: 500;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            padding: 0.5rem 0;
+            color: #fff; font-weight: 500; padding: 0.4rem 0;
             border-bottom: 2px solid transparent;
         }
-
-        .nav-menu a:hover {
-            border-bottom: 2px solid white;
-            color: white;
-        }
-
-        /* Mobile Menu Toggle */
+        .nav-menu a:hover,
+        .nav-menu a[aria-current="true"] { border-bottom-color: #fff; color: #fff; text-decoration: none; }
         .mobile-menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            color: white;
-            font-size: 1.5rem;
-            cursor: pointer;
+            display: none; background: none; border: none; color: #fff;
+            font-size: 1.6rem; cursor: pointer; line-height: 1;
         }
 
-        #wrapper {
-            display: flex;
-            flex-direction: column;
-        }
+        /* Sections */
+        section.block { display: flex; position: relative; }
+        section.block:nth-of-type(even) { background: #f6f8f7; }
 
-        section {
-            display: flex;
-            min-height: 100vh;
+        section.block > header,
+        section.block > .content { padding: 5rem 4rem; }
+
+        section.block > header {
+            flex: 0 0 32%;
+            display: flex; flex-direction: column; justify-content: flex-start;
+            border-right: solid 1px rgba(0,0,0,0.06);
+        }
+        section.block > header h2 { position: sticky; top: 140px; }
+        section.block > .content { flex: 1; min-width: 0; }
+
+        /* Hero */
+        .intro {
             position: relative;
+            min-height: 78vh;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; color: #fff;
+            background:
+                linear-gradient(135deg, rgba(31, 74, 61, 0.88), rgba(74, 124, 107, 0.78)),
+                url('images/gallery/fulls/exterior-front.jpg') center / cover no-repeat;
+            padding: 6rem 2rem;
         }
-
-        section.intro {
-            background: linear-gradient(135deg, rgba(44, 95, 79, 0.9), rgba(74, 124, 107, 0.9));
-            color: white;
+        .intro .inner { max-width: 820px; }
+        .intro h1 { font-size: 3.4rem; color: #fff; margin-bottom: 0.5rem; }
+        .intro .tagline { font-size: 1.3rem; opacity: 0.95; margin-bottom: 1.5rem; }
+        .intro .badges {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem;
+            list-style: none; margin-bottom: 2.25rem;
         }
-
-        section:not(.intro):nth-child(even) {
-            background: #f8f9fa;
-        }
-
-        section > header,
-        section > .content {
-            padding: 5rem 4rem;
-        }
-
-        section > header {
-            flex: 0 0 35%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            background: rgba(255, 255, 255, 0.02);
-            border-right: solid 1px rgba(255, 255, 255, 0.08);
-        }
-
-        section:not(.intro) > header {
-            background: transparent;
-            border-right: solid 1px rgba(0, 0, 0, 0.05);
-        }
-
-        section > .content {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .intro header {
-            text-align: center;
-            padding: 8rem 4rem;
-        }
-
-        .intro h1 {
-            font-size: 3.5rem;
-            margin-bottom: 0.5rem;
-            color: white;
-        }
-
-        .intro p {
-            font-size: 1.25rem;
-            opacity: 0.9;
-            margin-bottom: 2rem;
-        }
-
-        .intro .content {
-            padding: 0;
-            background: rgba(0, 0, 0, 0.15);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .intro .content img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+        .intro .badges li {
+            border: 1px solid rgba(255,255,255,0.5); border-radius: 999px;
+            padding: 0.25rem 0.9rem; font-size: 0.95rem;
         }
 
         ul.actions {
-            list-style: none;
-            display: flex;
-            gap: 1rem;
-            padding: 0;
-            justify-content: center;
+            list-style: none; display: flex; flex-wrap: wrap; gap: 1rem;
+            padding: 0; justify-content: center;
         }
+        ul.actions.left { justify-content: flex-start; }
 
         .button {
-            display: inline-block;
-            padding: 0.9rem 2.5rem;
-            background: white;
-            color: #2c5f4f;
-            border: 2px solid white;
-            border-radius: 3px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            cursor: pointer;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
+            display: inline-block; padding: 0.9rem 2.2rem;
+            background: #fff; color: #2c5f4f; border: 2px solid #fff; border-radius: 4px;
+            font-weight: 700; cursor: pointer; font-size: 0.9rem;
+            text-transform: uppercase; letter-spacing: 0.08em;
+            transition: all 0.2s ease; font-family: inherit;
         }
+        .button:hover { background: transparent; color: #fff; text-decoration: none; }
+        .button.primary { background: #4a7c6b; border-color: #4a7c6b; color: #fff; }
+        .button.primary:hover { background: #2c5f4f; border-color: #2c5f4f; color: #fff; }
+        .button.outline { background: transparent; color: #2c5f4f; border-color: #2c5f4f; }
+        .button.outline:hover { background: #2c5f4f; color: #fff; }
+        .button.large { padding: 1.05rem 2.8rem; font-size: 1rem; }
+        .button[disabled] { opacity: 0.6; cursor: default; }
 
-        .button:hover {
-            background: transparent;
-            color: white;
+        /* At-a-glance facts */
+        .facts {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 1.25rem; list-style: none; margin: 1.5rem 0 0;
         }
-
-        .button.primary {
-            background: #4a7c6b;
-            border-color: #4a7c6b;
-            color: white;
+        .facts li {
+            background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 8px;
+            padding: 1.25rem 1.4rem;
         }
-
-        .button.primary:hover {
-            background: #2c5f4f;
-            border-color: #2c5f4f;
-        }
-
-        .button.large {
-            padding: 1.1rem 3rem;
-            font-size: 1rem;
-        }
-
-        .scrolly {
-            display: block;
-            width: 3rem;
-            height: 3rem;
-            margin: 2rem auto 0;
-            border: 2px solid rgba(255, 255, 255, 0.5);
-            border-radius: 50%;
-            position: relative;
-            cursor: pointer;
-            transition: border-color 0.2s ease;
-        }
-
-        .scrolly:hover {
-            border-color: white;
-        }
-
-        .scrolly:after {
-            content: '';
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: 0.5rem;
-            height: 0.5rem;
-            border-right: 2px solid white;
-            border-bottom: 2px solid white;
-            transform: translate(-50%, -70%) rotate(45deg);
-        }
+        .facts .num { display: block; font-size: 2rem; font-weight: 700; color: #2c5f4f; line-height: 1.2; }
+        .facts .label { color: #555; font-size: 0.98rem; }
 
         ul.feature-icons {
-            list-style: none;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            padding: 0;
+            list-style: none; display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.75rem; padding: 0;
         }
-
-        ul.feature-icons li {
-            padding-left: 3.5rem;
-            position: relative;
-        }
-
+        ul.feature-icons li { padding-left: 3.4rem; position: relative; min-height: 2.5rem; }
         ul.feature-icons li:before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 2.5rem;
-            height: 2.5rem;
-            background: #4a7c6b;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            font-size: 1.2rem;
+            content: '\2713'; position: absolute; left: 0; top: 0;
+            width: 2.4rem; height: 2.4rem; background: #4a7c6b; color: #fff;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-weight: bold; font-size: 1.1rem;
         }
 
-        ul.alt {
-            list-style: none;
-            padding: 0;
-        }
+        /* Sub-groups inside a section (services, gallery rooms) */
+        .group { margin: 2.25rem 0 0; }
+        .group:first-of-type { margin-top: 1rem; }
+        .group h3 { padding-bottom: 0.5rem; border-bottom: 2px solid rgba(74,124,107,0.25); }
 
-        ul.alt li {
-            padding: 1rem 0;
-            border-top: solid 1px rgba(0, 0, 0, 0.1);
-        }
+        ul.alt { list-style: none; padding: 0; }
+        ul.alt li { padding: 0.9rem 0; border-top: solid 1px rgba(0,0,0,0.08); }
+        ul.alt li:first-child { border-top: 0; }
 
-        ul.alt li:first-child {
-            border-top: 0;
-        }
-
+        /* Gallery */
         .gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-            margin: 2rem 0;
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1rem; margin: 1rem 0 0;
         }
-
-        .gallery a {
-            display: block;
-            position: relative;
-            overflow: hidden;
-            border-radius: 4px;
-            background: #ddd;
-            aspect-ratio: 4/3;
+        .gallery figure { margin: 0; }
+        .gallery button {
+            display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in;
+            border-radius: 6px; overflow: hidden; background: #ddd; aspect-ratio: 4 / 3;
         }
-
-        .gallery a.portrait {
-            aspect-ratio: 3/4;
-        }
-
-        .gallery a.landscape {
-            aspect-ratio: 16/9;
-        }
-
         .gallery img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+            width: 100%; height: 100%; object-fit: cover; display: block;
             transition: transform 0.3s ease;
         }
+        .gallery button:hover img { transform: scale(1.04); }
+        .gallery figcaption { font-size: 0.92rem; color: #555; padding-top: 0.4rem; line-height: 1.45; }
 
-        .gallery a:hover img {
-            transform: scale(1.05);
+        /* Lightbox */
+        .lightbox {
+            position: fixed; inset: 0; background: rgba(10, 20, 16, 0.92);
+            display: none; align-items: center; justify-content: center;
+            z-index: 3000; padding: 3rem 4.5rem;
         }
-
-        ul.items {
-            list-style: none;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            padding: 0;
-            margin: 3rem 0;
+        .lightbox.open { display: flex; }
+        .lightbox figure { margin: 0; max-width: 1100px; width: 100%; text-align: center; }
+        .lightbox img {
+            max-width: 100%; max-height: 78vh; object-fit: contain;
+            border-radius: 4px; box-shadow: 0 10px 40px rgba(0,0,0,0.5);
         }
+        .lightbox figcaption { color: #eee; margin-top: 0.9rem; }
+        .lightbox .lb-btn {
+            position: absolute; background: rgba(255,255,255,0.12); color: #fff; border: 0;
+            width: 3rem; height: 3rem; border-radius: 50%; font-size: 1.6rem; cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .lightbox .lb-btn:hover { background: rgba(255,255,255,0.25); }
+        .lb-close { top: 1rem; right: 1rem; }
+        .lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+        .lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
 
-        ul.items li h3 {
-            margin-bottom: 0.5rem;
-            font-size: 1rem;
-            text-transform: uppercase;
+        /* FAQ */
+        .faq details {
+            border: 1px solid rgba(0,0,0,0.1); border-radius: 6px;
+            padding: 0.9rem 1.2rem; margin-bottom: 0.8rem; background: #fff;
+        }
+        .faq summary { cursor: pointer; font-weight: 600; color: #2c5f4f; }
+        .faq details[open] summary { margin-bottom: 0.5rem; }
+        .faq details p { margin: 0; }
+
+        /* Contact */
+        .contact-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.5rem; }
+        form .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem; }
+        form .field { grid-column: span 2; }
+        form .field.half { grid-column: span 1; }
+        form label { display: block; font-size: 0.9rem; font-weight: 600; color: #2c5f4f; margin-bottom: 0.25rem; }
+        input[type="text"], input[type="email"], input[type="tel"], textarea {
+            width: 100%; padding: 0.8rem 1rem; border: solid 1px rgba(0,0,0,0.2);
+            border-radius: 4px; font-family: inherit; font-size: 1rem; background: #fff;
+        }
+        input:focus, textarea:focus { border-color: #4a7c6b; }
+        textarea { resize: vertical; min-height: 140px; }
+
+        .form-status {
+            display: none; margin: 1rem 0 0; padding: 0.85rem 1.1rem;
+            border-radius: 4px; font-weight: 600;
+        }
+        .form-status.shown { display: block; }
+        .form-status.ok { background: rgba(74,124,107,0.12); color: #2c5f4f; }
+        .form-status.err { background: rgba(176,58,46,0.1); color: #8f2f24; }
+
+        ul.items { list-style: none; padding: 0; display: grid; gap: 1.25rem; }
+        ul.items h3 {
+            margin-bottom: 0.15rem; font-size: 0.85rem; text-transform: uppercase;
             letter-spacing: 0.1em;
-            color: #2c5f4f;
+        }
+        ul.items span, ul.items a { color: #444; }
+
+        .map {
+            margin-top: 2rem; border: 0; width: 100%; height: 320px; border-radius: 8px;
         }
 
-        ul.items li span,
-        ul.items li a {
-            display: block;
-            color: #666;
+        .site-footer {
+            padding: 2rem; text-align: center; color: #777; font-size: 0.9rem;
+            border-top: solid 1px rgba(0,0,0,0.1);
         }
+        .site-footer a { color: #777; text-decoration: underline; }
 
-        form .fields {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-            margin-bottom: 1.5rem;
+        /* Mobile call button */
+        .call-fab {
+            display: none; position: fixed; right: 1rem; bottom: 1rem; z-index: 900;
+            background: #f0b429; color: #1f2d27; font-weight: 700;
+            padding: 0.85rem 1.3rem; border-radius: 999px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.25);
         }
-
-        form .field {
-            grid-column: span 2;
-        }
-
-        form .field.half {
-            grid-column: span 1;
-        }
-
-        input[type="text"],
-        input[type="email"],
-        input[type="tel"],
-        textarea {
-            width: 100%;
-            padding: 0.9rem 1.2rem;
-            border: solid 1px rgba(0, 0, 0, 0.15);
-            border-radius: 4px;
-            font-family: inherit;
-            font-size: 1rem;
-            transition: border-color 0.2s ease;
-        }
-
-        input:focus,
-        textarea:focus {
-            outline: none;
-            border-color: #4a7c6b;
-        }
-
-        textarea {
-            resize: vertical;
-            min-height: 150px;
-        }
-        blockquote {
-            border-left: 4px solid #4a7c6b;
-            padding: 1.5rem 2rem;
-            margin: 2rem 0;
-            background: rgba(74, 124, 107, 0.05);
-            font-style: italic;
-        }
-
-        blockquote strong {
-            font-style: normal;
-            display: block;
-            margin-top: 1rem;
-        }
-        blockquote {
-            border-left: 4px solid #4a7c6b;
-            padding: 1.5rem 2rem;
-            margin: 2rem 0;
-            background: rgba(74, 124, 107, 0.05);
-            font-style: italic;
-        }
-
-        blockquote strong {
-            font-style: normal;
-            display: block;
-            margin-top: 1rem;
-        }
-
-        .copyright {
-            padding: 2rem 4rem;
-            text-align: center;
-            color: #999;
-            font-size: 0.9rem;
-            border-top: solid 1px rgba(0, 0, 0, 0.1);
-        }
-
-        .image.main {
-            display: block;
-            width: 100%;
-            margin: 2rem 0;
-            border-radius: 4px;
-            overflow: hidden;
-            aspect-ratio: 16/9;
-        }
-
-        .image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+        .call-fab:hover { color: #1f2d27; text-decoration: none; }
 
         @media screen and (max-width: 980px) {
-            section {
-                flex-direction: column;
-                min-height: auto;
-            }
-
-            section > header {
-                border-right: 0;
-                border-bottom: solid 1px rgba(0, 0, 0, 0.05);
-            }
-
-            section > header,
-            section > .content {
-                padding: 3rem 2rem;
-                flex: none;
-            }
-
-            .intro h1 {
-                font-size: 2.5rem;
-            }
-
-            form .field.half {
-                grid-column: span 2;
-            }
+            section.block { flex-direction: column; }
+            section.block > header { border-right: 0; padding-bottom: 0; }
+            section.block > header h2 { position: static; }
+            section.block > header, section.block > .content { padding: 3rem 2rem; flex: none; }
+            section.block > .content { padding-top: 1rem; }
+            .intro h1 { font-size: 2.5rem; }
+            .contact-grid { grid-template-columns: 1fr; }
         }
 
         @media screen and (max-width: 768px) {
             .nav-menu {
-                position: fixed;
-                top: 70px;
-                right: -100%;
-                width: 70%;
-                height: calc(100vh - 70px);
+                position: fixed; top: 0; right: -100%; width: 75%; height: 100vh;
                 background: linear-gradient(135deg, #2c5f4f, #4a7c6b);
-                flex-direction: column;
-                padding: 2rem;
-                gap: 1.5rem;
-                transition: right 0.3s ease;
-                box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+                flex-direction: column; padding: 5rem 2rem 2rem; gap: 1.25rem;
+                transition: right 0.3s ease; box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+                overflow-y: auto;
             }
-
-            .nav-menu.active {
-                right: 0;
-            }
-
-            .mobile-menu-toggle {
-                display: block;
-            }
-
-            .nav-menu a {
-                font-size: 1.2rem;
-                padding: 1rem 0;
-            }
+            .nav-menu.active { right: 0; }
+            .mobile-menu-toggle { display: block; position: relative; z-index: 1100; }
+            .nav-menu a { font-size: 1.2rem; }
+            .call-fab { display: inline-block; }
+            .top-bar .phone-link { display: none; }
+            .lightbox { padding: 3rem 0.5rem 5rem; }
+            .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
         }
 
         @media screen and (max-width: 736px) {
             body { font-size: 16px; }
-            h1 { font-size: 2rem; }
             h2 { font-size: 1.75rem; }
-            h3 { font-size: 1.25rem; }
-            
-            section > header,
-            section > .content {
-                padding: 2rem 1.5rem;
-            }
-            
-            .nav-container {
-                padding: 1rem 1.5rem;
-            }
-            
-            .nav-logo {
-                font-size: 1.1rem;
-            }
+            h3 { font-size: 1.2rem; }
+            .intro h1 { font-size: 2.1rem; }
+            .intro .tagline { font-size: 1.1rem; }
+            section.block > header, section.block > .content { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .nav-container, .top-bar .inner { padding-left: 1.5rem; padding-right: 1.5rem; }
+            form .field.half { grid-column: span 2; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            * { transition: none !important; }
+            .gallery button:hover img { transform: none; }
+        }
+
+        /* Families often print the details to compare homes. */
+        @media print {
+            .site-header, .call-fab, .lightbox, .map, form, .skip-link { display: none !important; }
+            .intro { min-height: 0; background: none; color: #000; padding: 0 0 1.5rem; text-align: left; }
+            .intro h1 { color: #000; font-size: 2rem; }
+            .intro .badges li { border-color: #999; }
+            .intro ul.actions { display: none; }
+            section.block { display: block; }
+            section.block > header, section.block > .content { padding: 0 0 1.25rem; }
+            .faq details { border: 0; padding: 0; }
+            body { font-size: 12pt; color: #000; }
+            a { color: #000; text-decoration: none; }
         }
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Navigation Bar -->
-    <nav class="nav-bar">
-        <div class="nav-container">
-            <div class="nav-logo">Serenity Pines AFH</div>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#intro">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#tour">Tour</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="mobile-menu-toggle" id="mobileToggle">☰</button>
+    <div class="site-header">
+        <div class="top-bar">
+            <div class="inner">
+                <span><span class="openings">Now accepting residents: 3 openings</span></span>
+                <a class="phone-link" href="tel:+15103853017">Call (510) 385-3017</a>
+            </div>
         </div>
-    </nav>
-
-    <div id="wrapper">
-
-        <!-- Intro -->
-        <section class="intro" id="intro">
-            <header>
-                <h1>Serenity Pines AFH LLC</h1>
-                <p>Compassionate Care in Renton, WA | Person-Centered Approach</p>
-                <ul class="actions">
-                    <li><a href="#about" class="arrow scrolly"><span class="label">Next</span></a></li>
+        <nav class="nav-bar" aria-label="Main">
+            <div class="nav-container">
+                <a href="#intro" class="nav-logo">Serenity Pines AFH</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Care</a></li>
+                    <li><a href="#tour">Tour</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
-            </header>
-            <div class="content">
-                <img src="images/gallery/fulls/exterior-front.jpg" alt="Serenity Pines Exterior" />
+                <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">&#9776;</button>
+            </div>
+        </nav>
+    </div>
+
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="intro" id="intro">
+            <div class="inner">
+                <h1>Serenity Pines AFH LLC</h1>
+                <p class="tagline">A licensed adult family home in Renton, WA, with person-centered care in a warm, accessible home.</p>
+                <ul class="badges">
+                    <li>Only 4 residents</li>
+                    <li>Hospice &amp; end-of-life care</li>
+                    <li>English &middot; Tigrinya &middot; Amharic</li>
+                </ul>
+                <ul class="actions">
+                    <li><a href="#contact" class="button primary large">Schedule a Tour</a></li>
+                    <li><a href="tel:+15103853017" class="button large">Call (510) 385-3017</a></li>
+                </ul>
             </div>
         </section>
 
         <!-- About -->
-        <!-- About -->
-        <section id="about">
+        <section class="block" id="about">
             <header>
                 <h2>About Us</h2>
             </header>
             <div class="content">
-                <p><strong>At Serenity Pines, quality care begins with understanding</strong> each individual's needs, preferences, and dignity. We provide exceptional care in a warm, home-like environment where residents feel safe, comfortable, and valued.</p>
-                <p>Our Adult Family Home is dedicated to supporting the unique needs of each individual with compassion and respect. We believe in creating individualized care plans that honor the dignity and independence of every person we serve, while maintaining open communication with families and healthcare teams.</p>
-                <span class="image main"><img src="images/gallery/fulls/living-room-fireplace.jpg" alt="Living Room" /></span>
+                <p><strong>At Serenity Pines, quality care begins with understanding</strong> each individual's needs, preferences, and dignity. We provide care in a warm, home-like environment where residents feel safe, comfortable, and valued.</p>
+                <p>As a small adult family home, we care for no more than four residents at a time. That means every person gets real attention, an individualized care plan, and caregivers who know them by name. We stay in close contact with families and healthcare teams.</p>
+
+                <ul class="facts">
+                    <li><span class="num">4</span><span class="label">Residents maximum, for a small, personal home</span></li>
+                    <li><span class="num">3</span><span class="label">Openings available now</span></li>
+                    <li><span class="num">3</span><span class="label">Languages spoken: English, Tigrinya, Amharic</span></li>
+                    <li><span class="num">24/7</span><span class="label">Call anytime; tours by appointment</span></li>
+                </ul>
+                <!-- TODO: add "WA DSHS License #______" here once the license number is confirmed. -->
+                <!-- TODO: add accepted payment types (private pay, Medicaid/COPES, LTC insurance, etc.) once confirmed.
+                     The openings count appears in three places: the top bar, the .facts list above, and the FAQ.
+                     Update all three together. -->
             </div>
         </section>
 
         <!-- Principles -->
-        <section>
+        <section class="block">
             <header>
                 <h2>Our Guiding Principles</h2>
             </header>
             <div class="content">
-                <p><strong>We are guided by core values</strong> that shape every aspect of care at Serenity Pines.</p>
+                <p><strong>We are guided by core values</strong> that shape every part of care at Serenity Pines.</p>
                 <ul class="feature-icons">
                     <li>Person-centered care tailored to each individual</li>
                     <li>Safety and comfort in a home-like setting</li>
                     <li>Respect for cultural, personal, and medical needs</li>
                     <li>Clear communication with families and care teams</li>
                     <li>Dignity and independence for all residents</li>
-                    <li>Compassionate, professional caregiving staff</li>
+                    <li>Compassionate, professional caregiving</li>
                 </ul>
             </div>
         </section>
 
         <!-- Services -->
-        <section id="services">
+        <section class="block" id="services">
             <header>
-                <h2>Comprehensive Care Services</h2>
+                <h2>Care Services</h2>
             </header>
             <div class="content">
-                <p><strong>We provide a full range of services</strong> to meet the diverse needs of our residents.</p>
+                <p><strong>We provide a full range of daily and specialized care</strong> to meet each resident's needs.</p>
 
-                <section>
-                    <header>
-                        <h3>Daily Living Assistance</h3>
-                    </header>
-                    <div class="content">
-                        <ul class="alt">
-                            <li><strong>Personal Care:</strong> Bathing, grooming, dressing, and hygiene assistance</li>
-                            <li><strong>Nutrition:</strong> Balanced meals accommodating dietary needs</li>
-                            <li><strong>Medication Management:</strong> Proper administration and monitoring</li>
-                            <li><strong>Mobility Support:</strong> Assistance with walking and transfers</li>
-                        </ul>
-                    </div>
-                </section>
+                <div class="group">
+                    <h3>Daily Living Assistance</h3>
+                    <ul class="alt">
+                        <li><strong>Personal care:</strong> bathing, grooming, dressing, and hygiene assistance</li>
+                        <li><strong>Nutrition:</strong> balanced meals that fit dietary needs</li>
+                        <li><strong>Medication management:</strong> administration and monitoring</li>
+                        <li><strong>Mobility support:</strong> help with walking and transfers</li>
+                    </ul>
+                </div>
 
-                <section>
-                    <header>
-                        <h3>Health & Wellness</h3>
-                    </header>
-                    <div class="content">
-                        <ul class="alt">
-                            <li><strong>Healthcare Coordination:</strong> Working with physicians and specialists</li>
-                            <li><strong>Health Monitoring:</strong> Regular assessments and vital sign checks</li>
-                            <li><strong>Specialized Care:</strong> Memory care, chronic condition management</li>
-                            <li><strong>Physical Activities:</strong> Gentle exercise and movement programs</li>
-                        </ul>
-                    </div>
-                </section>
+                <div class="group">
+                    <h3>Specialized Care</h3>
+                    <ul class="alt">
+                        <li><strong>Hospice &amp; end-of-life care:</strong> comfort-focused care, in partnership with hospice providers and families</li>
+                        <li><strong>Hoyer lift &amp; two-person transfers:</strong> for residents with limited mobility</li>
+                        <li><strong>Diabetic care:</strong> blood sugar monitoring, diabetic-friendly meals, and medication support</li>
+                    </ul>
+                </div>
+
+                <div class="group">
+                    <h3>Health &amp; Wellness</h3>
+                    <ul class="alt">
+                        <li><strong>Healthcare coordination:</strong> working with physicians and specialists</li>
+                        <li><strong>Health monitoring:</strong> regular check-ins and vital sign checks</li>
+                        <li><strong>Physical activity:</strong> gentle exercise and movement</li>
+                    </ul>
+                </div>
+
+                <div class="group">
+                    <h3>Accessible Home</h3>
+                    <ul class="alt">
+                        <li>Ramp entrance, roll-in shower, and bathroom grab bars</li>
+                        <li>Resident rooms set up for hospital beds and care equipment</li>
+                        <li>Outdoor deck with a view of the trees</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
-        <!-- Tour Our Facility -->
-        <section id="tour">
+        <!-- Tour -->
+        <section class="block" id="tour">
             <header>
-                <h2>Tour Our Facility</h2>
+                <h2>Tour Our Home</h2>
             </header>
             <div class="content">
-                <p><strong>Take a virtual tour</strong> of Serenity Pines and see our comfortable, accessible home environment.</p>
-                
-                <section>
-                    <header>
-                        <h3>Exterior & Entrance</h3>
-                    </header>
-                    <div class="content">
-                        <div class="gallery">
-                            <a href="images/gallery/fulls/exterior-front.jpg" class="landscape">
-                                <img src="images/gallery/fulls/exterior-front.jpg" alt="Exterior" />
-                            </a>
-                            <a href="images/gallery/fulls/entrance-accessible-ramp.jpg" class="landscape">
-                                <img src="images/gallery/fulls/entrance-accessible-ramp.jpg" alt="Accessible Entrance" />
-                            </a>
-                        </div>
+                <p><strong>Take a virtual tour</strong> of Serenity Pines. Select any photo to see it larger.</p>
+
+                <div class="group">
+                    <h3>Exterior &amp; Entrance</h3>
+                    <div class="gallery">
+                        <figure><button type="button"><img src="images/gallery/fulls/exterior-front.jpg" alt="Front of Serenity Pines, a single-story home with a landscaped yard" loading="lazy" /></button><figcaption>Front of the home</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/entrance-accessible-ramp.jpg" alt="Wheelchair-accessible ramp with wooden railings leading to the front door" loading="lazy" /></button><figcaption>Wheelchair-accessible ramp entrance</figcaption></figure>
                     </div>
-                </section>
+                </div>
 
-                <section>
-                    <header>
-                        <h3>Living Areas</h3>
-                    </header>
-                    <div class="content">
-                        <div class="gallery">
-                            <a href="images/gallery/fulls/living-room-open-plan.jpg" class="landscape">
-                                <img src="images/gallery/fulls/living-room-open-plan.jpg" alt="Living Room" />
-                            </a>
-                            <a href="images/gallery/fulls/living-room-fireplace.jpg" class="landscape">
-                                <img src="images/gallery/fulls/living-room-fireplace.jpg" alt="Living Space" />
-                            </a>
-                            <a href="images/gallery/fulls/living-room-sofa.jpg" class="landscape">
-                                <img src="images/gallery/fulls/living-room-sofa.jpg" alt="Common Area" />
-                            </a>
-                            <a href="images/gallery/fulls/dining-area.jpg" class="landscape">
-                                <img src="images/gallery/fulls/dining-area.jpg" alt="Dining" />
-                            </a>
-                        </div>
+                <div class="group">
+                    <h3>Living Areas</h3>
+                    <div class="gallery">
+                        <figure><button type="button"><img src="images/gallery/fulls/living-room-open-plan.jpg" alt="Open-plan living room with sofa, hardwood floors and sliding doors to the deck" loading="lazy" /></button><figcaption>Open, bright living room</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/living-room-fireplace.jpg" alt="Living room with stone fireplace, TV and large windows" loading="lazy" /></button><figcaption>Living room with fireplace</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/living-room-sofa.jpg" alt="Seating area with sofa and armchair beside tall windows" loading="lazy" /></button><figcaption>Comfortable common seating</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/dining-area.jpg" alt="Dining table with chairs under a chandelier" loading="lazy" /></button><figcaption>Dining area for shared meals</figcaption></figure>
                     </div>
-                </section>
+                </div>
 
-                <section>
-                    <header>
-                        <h3>Bedrooms</h3>
-                    </header>
-                    <div class="content">
-                        <div class="gallery">
-                            <a href="images/gallery/fulls/bedroom-resident-room.jpg">
-                                <img src="images/gallery/fulls/bedroom-resident-room.jpg" alt="Bedroom" />
-                            </a>
-                            <a href="images/gallery/fulls/bedroom-care-suite.jpg">
-                                <img src="images/gallery/fulls/bedroom-care-suite.jpg" alt="Bedroom" />
-                            </a>
-                            <a href="images/gallery/fulls/bedroom-window-view.jpg">
-                                <img src="images/gallery/fulls/bedroom-window-view.jpg" alt="Bedroom" />
-                            </a>
-                        </div>
+                <div class="group">
+                    <h3>Resident Rooms</h3>
+                    <div class="gallery">
+                        <figure><button type="button"><img src="images/gallery/fulls/bedroom-resident-room.jpg" alt="Resident bedroom with care bed, overbed table and storage" loading="lazy" /></button><figcaption>Resident room</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/bedroom-care-suite.jpg" alt="Care suite with hospital-style bed and bedside table" loading="lazy" /></button><figcaption>Care suite set up for a hospital bed</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/bedroom-window-view.jpg" alt="Bedroom with a large window looking out at trees, TV and dresser" loading="lazy" /></button><figcaption>Bedroom with a garden view</figcaption></figure>
                     </div>
-                </section>
+                </div>
 
-                <section>
-                    <header>
-                        <h3>Bathrooms</h3>
-                    </header>
-                    <div class="content">
-                        <div class="gallery">
-                            <a href="images/gallery/fulls/bathroom-roll-in-shower.jpg">
-                                <img src="images/gallery/fulls/bathroom-roll-in-shower.jpg" alt="Bathroom" />
-                            </a>
-                            <a href="images/gallery/fulls/bathroom-grab-bars.jpg">
-                                <img src="images/gallery/fulls/bathroom-grab-bars.jpg" alt="Bathroom" />
-                            </a>
-                        </div>
+                <div class="group">
+                    <h3>Bathrooms</h3>
+                    <div class="gallery">
+                        <figure><button type="button"><img src="images/gallery/fulls/bathroom-roll-in-shower.jpg" alt="Accessible bathroom with roll-in shower, shower chair and grab bars" loading="lazy" /></button><figcaption>Roll-in shower with shower chair</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/bathroom-grab-bars.jpg" alt="Bathroom with grab bars beside the toilet and sink" loading="lazy" /></button><figcaption>Grab bars for safe transfers</figcaption></figure>
                     </div>
-                </section>
+                </div>
 
-                <section>
-                    <header>
-                        <h3>Kitchen</h3>
-                    </header>
-                    <div class="content">
-                        <div class="gallery">
-                            <a href="images/gallery/fulls/kitchen-island.jpg" class="landscape">
-                                <img src="images/gallery/fulls/kitchen-island.jpg" alt="Kitchen" />
-                            </a>
-                            <a href="images/gallery/fulls/kitchen-entry.jpg" class="landscape">
-                                <img src="images/gallery/fulls/kitchen-entry.jpg" alt="Kitchen" />
-                            </a>
-                        </div>
+                <div class="group">
+                    <h3>Kitchen</h3>
+                    <div class="gallery">
+                        <figure><button type="button"><img src="images/gallery/fulls/kitchen-island.jpg" alt="Kitchen with dark wood cabinets and an island with bar stools" loading="lazy" /></button><figcaption>Full kitchen</figcaption></figure>
+                        <figure><button type="button"><img src="images/gallery/fulls/kitchen-entry.jpg" alt="View into the kitchen from the entry hallway" loading="lazy" /></button><figcaption>Kitchen and entry</figcaption></figure>
                     </div>
-                </section>
+                </div>
 
-                <section>
-                    <header>
-                        <h3>Outdoor Deck</h3>
-                    </header>
-                    <div class="content">
-                        <div class="gallery">
-                            <a href="images/gallery/fulls/outdoor-deck-view.jpg" class="landscape">
-                                <img src="images/gallery/fulls/outdoor-deck-view.jpg" alt="Deck" />
-                            </a>
-                        </div>
+                <div class="group">
+                    <h3>Outdoor Deck</h3>
+                    <div class="gallery">
+                        <figure><button type="button"><img src="images/gallery/fulls/outdoor-deck-view.jpg" alt="Wooden deck with seating overlooking tall evergreen trees" loading="lazy" /></button><figcaption>Deck overlooking the trees</figcaption></figure>
                     </div>
-                </section>
+                </div>
 
-            </div>
-        </section>
-
-        <!-- Call to Action -->
-        <section>
-            <header>
-                <h2>Visit Us Today</h2>
-            </header>
-            <div class="content">
-                <p><strong>Experience Serenity Pines for yourself.</strong> We welcome you to tour our home, meet our staff, and see why families trust us with their loved ones' care.</p>
-                <ul class="actions">
-                    <li><a href="#contact" class="button primary large scrolly">Schedule a Tour</a></li>
-                    <li><a href="tel:+15103853017" class="button large">Call Us Today</a></li>
+                <ul class="actions left" style="margin-top:2.5rem">
+                    <li><a href="#contact" class="button primary large">Schedule an In-Person Tour</a></li>
+                    <li><a href="tel:+15103853017" class="button outline large">Call Us</a></li>
                 </ul>
+            </div>
+        </section>
+
+        <!--
+        TESTIMONIALS: uncomment and fill in once families give permission to share their words.
+        <section class="block" id="testimonials">
+            <header><h2>What Families Say</h2></header>
+            <div class="content">
+                <blockquote>"Quote from a family member." <strong>- First name, daughter of a resident</strong></blockquote>
+            </div>
+        </section>
+        -->
+
+        <!-- FAQ -->
+        <section class="block" id="faq">
+            <header>
+                <h2>Frequently Asked Questions</h2>
+            </header>
+            <div class="content faq">
+                <details>
+                    <summary>What is an adult family home?</summary>
+                    <p>An adult family home (AFH) is a residential home licensed by Washington State to provide room, board, and personal care for a small number of adults. Residents get the attention of a small household instead of a large facility.</p>
+                </details>
+                <details>
+                    <summary>How many residents live at Serenity Pines?</summary>
+                    <p>We care for up to four residents, and we currently have three openings.</p>
+                </details>
+                <details>
+                    <summary>What kinds of care do you provide?</summary>
+                    <p>Help with daily living (bathing, dressing, meals, medications, mobility), plus hospice and end-of-life care, Hoyer lift and two-person transfers, and diabetic care. Call us to talk through your loved one's specific needs.</p>
+                </details>
+                <details>
+                    <summary>What languages do your caregivers speak?</summary>
+                    <p>English, Tigrinya, and Amharic.</p>
+                </details>
+                <details>
+                    <summary>Can we visit before deciding?</summary>
+                    <p>Yes, please do. Tours are by appointment. Call <a href="tel:+15103853017">(510) 385-3017</a> or send us a message below and we'll set up a time.</p>
+                </details>
+                <!-- TODO: add "What payment options do you accept?" once confirmed.
+                     Any question added here should also be added to the FAQPage structured data at the top of this file. -->
             </div>
         </section>
 
         <!-- Contact -->
-        <section id="contact">
+        <section class="block" id="contact">
             <header>
                 <h2>Contact Us</h2>
             </header>
             <div class="content">
-                <p><strong>Have questions or ready to learn more?</strong> Reach out to us anytime.</p>
-                <form action="https://formspree.io/f/REPLACE_WITH_YOUR_ID" method="POST">
-                    <input type="hidden" name="_subject" value="New Serenity Pines inquiry" />
-                    <div class="fields">
-                        <div class="field half">
-                            <input type="text" name="name" placeholder="Your Name" required />
+                <p><strong>Have questions or ready to schedule a tour?</strong> Call us anytime or send a message and we'll get back to you.</p>
+                <div class="contact-grid">
+                    <!-- Sends to the business inbox via FormSubmit (no account needed).
+                         The FIRST submission triggers a one-time activation email to serenitypinesafh@gmail.com;
+                         click the link in it and all later messages arrive normally.
+                         With JavaScript on, the message is posted in the background (data-ajax) and the visitor
+                         stays on this page. Without it, the plain POST below still works and FormSubmit shows
+                         its own confirmation page.
+                         NOTE: the address in the action is visible to email scrapers. After activating, FormSubmit
+                         gives you a random endpoint (formsubmit.co/<random>) - swap both URLs for it. -->
+                    <form action="https://formsubmit.co/serenitypinesafh@gmail.com"
+                          data-ajax="https://formsubmit.co/ajax/serenitypinesafh@gmail.com"
+                          method="POST" id="contactForm">
+                        <input type="hidden" name="_subject" value="New Serenity Pines website inquiry" />
+                        <input type="hidden" name="_template" value="table" />
+                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+                        <div class="fields">
+                            <div class="field half">
+                                <label for="f-name">Your name</label>
+                                <input id="f-name" type="text" name="name" autocomplete="name" required />
+                            </div>
+                            <div class="field half">
+                                <label for="f-email">Email</label>
+                                <input id="f-email" type="email" name="email" autocomplete="email" required />
+                            </div>
+                            <div class="field half">
+                                <label for="f-phone">Phone</label>
+                                <input id="f-phone" type="tel" name="phone" autocomplete="tel" />
+                            </div>
+                            <div class="field half">
+                                <label for="f-subject">I'm interested in</label>
+                                <input id="f-subject" type="text" name="interest" placeholder="e.g. a tour, availability" />
+                            </div>
+                            <div class="field">
+                                <label for="f-message">Message</label>
+                                <textarea id="f-message" name="message" rows="6" placeholder="Tell us a little about your loved one's needs..." required></textarea>
+                            </div>
                         </div>
-                        <div class="field half">
-                            <input type="email" name="_replyto" placeholder="Your Email" required />
-                        </div>
-                        <div class="field half">
-                            <input type="tel" name="phone" placeholder="Phone Number" />
-                        </div>
-                        <div class="field half">
-                            <input type="text" name="subject" placeholder="Subject" />
-                        </div>
-                        <div class="field">
-                            <textarea name="message" placeholder="Your message..." rows="7" required></textarea>
-                        </div>
-                    </div>
-                    <ul class="actions">
-                        <li><button type="submit" class="button primary">Send Message</button></li>
+                        <ul class="actions left">
+                            <li><button type="submit" class="button primary">Send Message</button></li>
+                        </ul>
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <ul class="items">
+                        <li>
+                            <h3>Location</h3>
+                            <span>426 Stevens Ave NW<br />Renton, WA 98057</span><br />
+                            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=426+Stevens+Ave+NW,+Renton,+WA+98057" target="_blank" rel="noopener">Get directions &rarr;</a>
+                        </li>
+                        <li>
+                            <h3>Phone</h3>
+                            <a href="tel:+15103853017">(510) 385-3017</a>
+                        </li>
+                        <li>
+                            <h3>Email</h3>
+                            <a href="mailto:serenitypinesafh@gmail.com">serenitypinesafh@gmail.com</a>
+                        </li>
+                        <li>
+                            <h3>Hours</h3>
+                            <span>Call anytime<br />Tours by appointment</span>
+                        </li>
                     </ul>
-                </form>
+                </div>
+                <iframe class="map" title="Map showing Serenity Pines at 426 Stevens Ave NW, Renton, WA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    src="https://www.google.com/maps?q=426+Stevens+Ave+NW,+Renton,+WA+98057&amp;output=embed"></iframe>
             </div>
-            <footer>
-                <ul class="items">
-                    <li>
-                        <h3>Location</h3>
-                        <span>426 Stevens Ave NW<br />Renton, WA 98057</span>
-                    </li>
-                    <li>
-                        <h3>Phone</h3>
-                        <a href="tel:+15103853017">(510) 385-3017</a>
-                    </li>
-                    <li>
-                        <h3>Email</h3>
-                        <a href="mailto:serenitypinesafh@gmail.com">serenitypinesafh@gmail.com</a>
-                    </li>
-                    <li>
-                        <h3>Hours</h3>
-                        <span>Tours by appointment<br />Call anytime</span>
-                    </li>
-                </ul>
-            </footer>
         </section>
+    </main>
 
-        <!-- Copyright -->
-        <div class="copyright">&copy; 2024 Serenity Pines AFH LLC. All rights reserved.</div>
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Serenity Pines AFH LLC &middot; 426 Stevens Ave NW, Renton, WA 98057 &middot; <a href="tel:+15103853017">(510) 385-3017</a></p>
+        <p>Design adapted from <a href="https://html5up.net" target="_blank" rel="noopener">HTML5 UP</a></p>
+    </footer>
 
+    <a class="call-fab" href="tel:+15103853017" aria-label="Call Serenity Pines">&#9742; Call now</a>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
+        <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <figure>
+            <img id="lb-img" src="" alt="" />
+            <figcaption id="lb-cap"></figcaption>
+        </figure>
+        <button class="lb-btn lb-next" type="button" aria-label="Next photo">&#8250;</button>
     </div>
 
     <script>
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const target = document.querySelector(targetId);
-                
-                if (target) {
-                    // Close mobile menu if open
-                    document.getElementById('navMenu').classList.remove('active');
-                    
-                    // Scroll to target
-                    target.scrollIntoView({ 
-                        behavior: 'smooth', 
-                        block: 'start' 
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu
+        const navMenu = document.getElementById('navMenu');
+        const toggle = document.getElementById('mobileToggle');
+        function setMenu(open) {
+            navMenu.classList.toggle('active', open);
+            toggle.setAttribute('aria-expanded', String(open));
+            toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            toggle.textContent = open ? '\u2715' : '\u2630';
+        }
+        toggle.addEventListener('click', () => setMenu(!navMenu.classList.contains('active')));
+        navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+        document.addEventListener('click', e => {
+            if (!navMenu.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
+        });
+
+        // Underline the nav link for the section being viewed
+        const navLinks = Array.from(navMenu.querySelectorAll('a[href^="#"]'));
+        const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+        if ('IntersectionObserver' in window && sections.length) {
+            const spy = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    navLinks.forEach(a => {
+                        if (a.getAttribute('href') === '#' + entry.target.id) a.setAttribute('aria-current', 'true');
+                        else a.removeAttribute('aria-current');
                     });
-                }
-            });
-        });
+                });
+            }, { rootMargin: '-45% 0px -50% 0px' });
+            sections.forEach(s => spy.observe(s));
+        }
 
-        // Mobile menu toggle
-        document.getElementById('mobileToggle').addEventListener('click', function() {
-            document.getElementById('navMenu').classList.toggle('active');
-        });
+        // Lightbox
+        const figures = Array.from(document.querySelectorAll('.gallery figure'));
+        const lb = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lb-img');
+        const lbCap = document.getElementById('lb-cap');
+        let current = 0, lastFocus = null;
 
-        // Close mobile menu when clicking outside
-        document.addEventListener('click', function(event) {
-            const navMenu = document.getElementById('navMenu');
-            const toggle = document.getElementById('mobileToggle');
-            
-            if (!navMenu.contains(event.target) && !toggle.contains(event.target)) {
-                navMenu.classList.remove('active');
+        function show(i) {
+            current = (i + figures.length) % figures.length;
+            const img = figures[current].querySelector('img');
+            lbImg.src = img.src;
+            lbImg.alt = img.alt;
+            lbCap.textContent = figures[current].querySelector('figcaption').textContent
+                + ' (' + (current + 1) + ' of ' + figures.length + ')';
+        }
+        function openLb(i) {
+            lastFocus = document.activeElement;
+            show(i);
+            lb.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            lb.querySelector('.lb-close').focus();
+        }
+        function closeLb() {
+            lb.classList.remove('open');
+            lbImg.removeAttribute('src');
+            document.body.style.overflow = '';
+            if (lastFocus) lastFocus.focus();
+        }
+        figures.forEach((f, i) => f.querySelector('button').addEventListener('click', () => openLb(i)));
+        lb.querySelector('.lb-close').addEventListener('click', closeLb);
+        lb.querySelector('.lb-prev').addEventListener('click', () => show(current - 1));
+        lb.querySelector('.lb-next').addEventListener('click', () => show(current + 1));
+        lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+        document.addEventListener('keydown', e => {
+            if (!lb.classList.contains('open')) {
+                if (e.key === 'Escape') setMenu(false);
+                return;
             }
+            if (e.key === 'Escape') closeLb();
+            if (e.key === 'ArrowLeft') show(current - 1);
+            if (e.key === 'ArrowRight') show(current + 1);
+        });
+
+        // Send the contact form in the background so the visitor stays on the page.
+        // Without JavaScript the form's plain POST to FormSubmit still works.
+        const form = document.getElementById('contactForm');
+        const statusLine = document.getElementById('formStatus');
+        const ajaxUrl = form.dataset.ajax;
+
+        function setStatus(kind, text) {
+            statusLine.textContent = text;
+            statusLine.className = 'form-status shown ' + kind;
+        }
+
+        if (ajaxUrl && window.fetch) {
+            form.addEventListener('submit', e => {
+                e.preventDefault();
+                const button = form.querySelector('button[type="submit"]');
+                button.disabled = true;
+                setStatus('ok', 'Sending your message...');
+
+                fetch(ajaxUrl, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { Accept: 'application/json' }
+                })
+                    .then(res => {
+                        if (!res.ok) throw new Error('Request failed');
+                        form.reset();
+                        setStatus('ok', 'Thank you. Your message has been sent and we will get back to you soon.');
+                    })
+                    .catch(() => {
+                        setStatus('err', 'Sorry, that message could not be sent. Please call (510) 385-3017 or email serenitypinesafh@gmail.com.');
+                    })
+                    .finally(() => { button.disabled = false; });
+            });
+        }
+
+        // Printed copies should show the FAQ answers, not collapsed summaries.
+        const faqDetails = Array.from(document.querySelectorAll('.faq details'));
+        let wasOpen = [];
+        window.addEventListener('beforeprint', () => {
+            wasOpen = faqDetails.map(d => d.open);
+            faqDetails.forEach(d => { d.open = true; });
+        });
+        window.addEventListener('afterprint', () => {
+            faqDetails.forEach((d, i) => { d.open = wasOpen[i]; });
         });
     </script>
-
 </body>
 </html>
