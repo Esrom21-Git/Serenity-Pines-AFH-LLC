@@ -13,7 +13,7 @@ We care for **no more than four residents** at a time, so every person gets real
 
 ## Live Website
 
-Visit our website: [https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/](https://esrom21-git.github.io/Serenity-Pines-AFH-LLC/)
+Visit our website: [https://serenitypinesafh.com/](https://serenitypinesafh.com/)
 
 ##  Features
 
